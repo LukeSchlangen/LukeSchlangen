@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 156" width="860" height="156" role="img" aria-labelledby="title desc">
+  <title id="title">Luke Schlangen — Lead AI Builder Advocate at Google</title>
+  <desc id="desc">GitHub profile banner for Luke Schlangen linking to luke.mn</desc>
+  <defs>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFDF5" />
+      <stop offset="100%" stop-color="#FEF8E2" />
+    </linearGradient>
+    <pattern id="dots-light" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#C9B980" opacity="0.22" />
+    </pattern>
+    <clipPath id="card-clip-light">
+      <rect x="1" y="1" width="858" height="154" rx="16" />
+    </clipPath>
+    <style>
+      .sans {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      }
+      .mono {
+        font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+      }
+      @keyframes dotPulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.4; }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      .d1 { animation: dotPulse 2.8s ease-in-out infinite 0s; }
+      .d2 { animation: dotPulse 2.8s ease-in-out infinite 0.35s; }
+      .d3 { animation: dotPulse 2.8s ease-in-out infinite 0.7s; }
+      .d4 { animation: dotPulse 2.8s ease-in-out infinite 1.05s; }
+      .cursor { animation: blink 1.1s steps(1, end) infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .d1, .d2, .d3, .d4, .cursor { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card-clip-light)">
+    <rect x="1" y="1" width="858" height="154" rx="16" fill="url(#bg-light)" />
+    <rect x="1" y="1" width="858" height="154" fill="url(#dots-light)" />
+  </g>
+  <rect x="1" y="1" width="858" height="154" rx="16" fill="none" stroke="#E8DFC0" stroke-width="1.5" />
+
+  <!-- Accent dot strip -->
+  <circle class="d1" cx="38" cy="30" r="4.5" fill="#4285F4" />
+  <circle class="d2" cx="54" cy="30" r="4.5" fill="#DB4437" />
+  <circle class="d3" cx="70" cy="30" r="4.5" fill="#F4B400" />
+  <circle class="d4" cx="86" cy="30" r="4.5" fill="#0F9D58" />
+  <text x="104" y="34" class="mono" font-size="11" font-weight="600" letter-spacing="1.4" fill="#52525B">GITHUB PROFILE</text>
+
+  <!-- Primary text column -->
+  <text x="34" y="76" class="sans" font-size="34" font-weight="800" letter-spacing="-0.6" fill="#18181B">Luke Schlangen</text>
+  <text x="34" y="103" class="sans" font-size="15.5" font-weight="500" fill="#52525B">Lead AI Builder Advocate at Google</text>
+  <text x="34" y="131" class="mono" font-size="13.5" font-weight="500" fill="#3F3F46"><tspan fill="#B45309" font-weight="700">$</tspan> learning follows excitement<tspan class="cursor" fill="#B45309" font-weight="700">_</tspan></text>
+
+  <!-- Right-side luke.mn callout badge -->
+  <rect x="634" y="34" width="192" height="88" rx="14" fill="#FCC83F" stroke="#E5B32E" stroke-width="1.5" />
+  <text x="730" y="73" text-anchor="middle" class="sans" font-size="22" font-weight="800" letter-spacing="-0.3" fill="#18181B">luke.mn ↗</text>
+  <text x="730" y="98" text-anchor="middle" class="sans" font-size="11.5" font-weight="500" fill="#18181B" opacity="0.82">Full site &amp; builder tools</text>
+</svg>
